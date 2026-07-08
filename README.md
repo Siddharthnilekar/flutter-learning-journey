@@ -1,0 +1,47 @@
+# 🚀 Flutter Learning Journey
+
+## 📚 Learning Checklist
+
+- [ ] 01. Responsive Layout
+- [ ] 02. DevOps in Flutter
+- [ ] 03. Error Handling
+- [ ] 04. Flutter State Management
+- [ ] 05. Flutter for Beginners (37 Hours)
+- [ ] 06. MVC in Flutter
+- [ ] 07. Retrofit
+- [ ] 08. Push Notifications
+- [ ] 09. GitHub Actions
+- [ ] 10. Flutter Animations
+- [ ] 11. Testing in Flutter
+- [ ] 12. BLoC in Flutter
+- [ ] 13. CI/CD in Flutter
+- [ ] 14. Firebase using Flutter
+- [ ] 15. Theme in Flutter
+- [ ] 16. Custom Painting
+- [ ] 17. UI Design in Flutter
+- [ ] 18. Flutter Best Practices
+- [ ] 19. Flutter Basic Crash Course
+- [ ] 20. Clean Architecture in Flutter
+- [ ] 21. 3D in Flutter
+- [ ] 22. Flutter TDD Clean Architecture
+- [ ] 23. Firebase Domain Driven Design (DDD)
+- [ ] 24. Mixins in Dart
+- [ ] 25. Proper Error Handling in Flutter & Dart
+- [ ] 26. Flutter Firebase Course (14 Hours)
+- [ ] 27. Riverpod
+- [ ] 28. Riverpod Code Generator
+- [ ] 29. Flutter with Gemini AI
+- [ ] 30. Flutter Flavors (Environments) with Codemagic
+- [ ] 31. Shorebird (Code Push)
+- [ ] 32. Release App on Google Play Store
+- [ ] 33. Release App on Apple App Store
+- [ ] 34. OneSignal Notifications
+- [ ] 35. Building Agentic Apps with Flutter (Part 1)
+- [ ] 36. Building Agentic Apps with Flutter (Part 2)
+- [ ] 37. Biometrics Authentication
+- [ ] 38. Flutter Automated Tests
+- [ ] 39. Deep Linking
+- [ ] 40. Building Great Native Apps with Flutter
+- [ ] 41. MCP in Flutter
+- [ ] 42. Genkit Dart
+- [ ] 43. Flutter + A2UI (GenUI)
